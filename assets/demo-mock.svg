@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+<rect width="1200" height="900" fill="#F7F2E9"/>
+<rect x="70" y="60" width="1060" height="780" rx="18" fill="#FFFDF8" stroke="#D8CFBE"/>
+<rect x="70" y="60" width="1060" height="54" rx="18" fill="#EFE8DA"/>
+<circle cx="105" cy="87" r="7" fill="#C9BFA9"/><circle cx="132" cy="87" r="7" fill="#C9BFA9"/><circle cx="159" cy="87" r="7" fill="#C9BFA9"/>
+<rect x="200" y="72" width="520" height="30" rx="15" fill="#FFFDF8"/><text x="220" y="93" font-family='Helvetica,Arial,sans-serif' font-size="15" fill="#6B655A">example.com/demo &#8212; fictional example</text>
+<text x="130" y="190" font-family='Helvetica,Arial,sans-serif' font-size="14" letter-spacing="4" fill="#B5541E">JUNIPER LANE CAF&#201; &#8212; FICTIONAL</text>
+<text x="130" y="262" font-family='Georgia,serif' font-size="58" fill="#1E1E1E">Coffee, baked</text>
+<text x="130" y="328" font-family='Georgia,serif' font-size="58" fill="#1E1E1E">things, slow mornings.</text>
+<text x="130" y="382" font-family='Helvetica,Arial,sans-serif' font-size="20" fill="#6B655A">Open Tue&#8211;Sun, 8:00&#8211;16:00. Menu, hours and directions</text>
+<text x="130" y="412" font-family='Helvetica,Arial,sans-serif' font-size="20" fill="#6B655A">on one page, built from verified facts only.</text>
+<rect x="130" y="452" width="190" height="52" rx="26" fill="#1E1E1E"/><text x="163" y="486" font-family='Helvetica,Arial,sans-serif' font-size="18" fill="#F7F2E9">See the menu</text>
+<rect x="340" y="452" width="190" height="52" rx="26" fill="none" stroke="#1E1E1E"/><text x="383" y="486" font-family='Helvetica,Arial,sans-serif' font-size="18" fill="#1E1E1E">Get directions</text>
+<rect x="130" y="565" width="290" height="150" rx="14" fill="#F7F2E9" stroke="#D8CFBE"/>
+<text x="154" y="622" font-family='Georgia,serif' font-size="26" fill="#1E1E1E">Flat white</text>
+<text x="154" y="668" font-family='Helvetica,Arial,sans-serif' font-size="19" fill="#6B655A">4.50 &#8212; example price</text>
+<rect x="450" y="565" width="290" height="150" rx="14" fill="#F7F2E9" stroke="#D8CFBE"/>
+<text x="474" y="622" font-family='Georgia,serif' font-size="26" fill="#1E1E1E">Cardamom bun</text>
+<text x="474" y="668" font-family='Helvetica,Arial,sans-serif' font-size="19" fill="#6B655A">3.75 &#8212; example price</text>
+<rect x="770" y="565" width="290" height="150" rx="14" fill="#F7F2E9" stroke="#D8CFBE"/>
+<text x="794" y="622" font-family='Georgia,serif' font-size="26" fill="#1E1E1E">Seasonal soup</text>
+<text x="794" y="668" font-family='Helvetica,Arial,sans-serif' font-size="19" fill="#6B655A">7.00 &#8212; example price</text>
+<text x="130" y="790" font-family='Helvetica,Arial,sans-serif' font-size="15" fill="#6B655A">Demo concept &#8212; not the official site. Every demo carries this footer until the owner says yes.</text></svg>

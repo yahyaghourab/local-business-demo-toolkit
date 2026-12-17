@@ -6,14 +6,15 @@ Most local businesses don't need a sales pitch. They need to *see* the website t
 
 No ads. No cold-calling. No portfolio required — the demo *is* the portfolio.
 
-```mermaid
-flowchart LR
-    A[Find target<br/>new opening, no website,<br/>active socials] --> B[Verify facts<br/>hours, prices, phone<br/>from their own posts]
-    B --> C[Build demo<br/>one page, one action,<br/>mobile-first]
-    C --> D[Pitch<br/>one short DM<br/>with the link]
-    D --> E[Track + follow up<br/>one nudge,<br/>then let go]
-    E --> F[Close<br/>deposit, launch<br/>on their domain]
-```
+![The demo-first pipeline: find, verify facts, build demo, pitch DM, track, close](assets/pipeline.svg)
+
+## What a demo looks like
+
+![Fictional demo site mock for Juniper Lane Café, with a demo-concept footer](assets/demo-mock.svg)
+
+*Fictional example. Every demo carries a discreet "demo concept — not the official site" footer until the owner says yes.*
+
+![Pitch tracker with fictional rows](assets/tracker.svg)
 
 ## Why demo-first works
 

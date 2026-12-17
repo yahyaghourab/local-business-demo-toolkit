@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="700" viewBox="0 0 1400 700">
+<rect width="1400" height="700" fill="#F7F2E9"/>
+<text x="70" y="80" font-family='Helvetica,Arial,sans-serif' font-size="15" letter-spacing="4" fill="#B5541E">PITCH TRACKER</text>
+<text x="70" y="128" font-family='Georgia,serif' font-size="42" fill="#1E1E1E">Every pitch, one row. No spam.</text>
+<rect x="70" y="170" width="1260" height="430" rx="16" fill="#FFFDF8" stroke="#D8CFBE"/>
+<text x="110" y="225" font-family='Helvetica,Arial,sans-serif' font-size="15" letter-spacing="2" fill="#6B655A">BUSINESS</text>
+<text x="560" y="225" font-family='Helvetica,Arial,sans-serif' font-size="15" letter-spacing="2" fill="#6B655A">STAGE</text>
+<text x="900" y="225" font-family='Helvetica,Arial,sans-serif' font-size="15" letter-spacing="2" fill="#6B655A">FOLLOW-UP</text>
+<text x="1100" y="225" font-family='Helvetica,Arial,sans-serif' font-size="15" letter-spacing="2" fill="#6B655A">STATUS</text>
+<line x1="70" y1="250" x2="1330" y2="250" stroke="#D8CFBE"/>
+<text x="110" y="315" font-family='Helvetica,Arial,sans-serif' font-size="21" fill="#1E1E1E" font-weight="bold">Juniper Lane Café</text>
+<text x="560" y="315" font-family='Helvetica,Arial,sans-serif' font-size="21" fill="#6B655A" >Demo sent</text>
+<text x="900" y="315" font-family='Helvetica,Arial,sans-serif' font-size="21" fill="#6B655A" >Dec 18</text>
+<text x="1100" y="315" font-family='Helvetica,Arial,sans-serif' font-size="21" fill="#6B655A" >Waiting</text>
+<line x1="110" y1="349" x2="1290" y2="349" stroke="#D8CFBE"/>
+<text x="110" y="393" font-family='Helvetica,Arial,sans-serif' font-size="21" fill="#1E1E1E" font-weight="bold">Example Barbershop</text>
+<text x="560" y="393" font-family='Helvetica,Arial,sans-serif' font-size="21" fill="#6B655A" >Follow-up due</text>
+<text x="900" y="393" font-family='Helvetica,Arial,sans-serif' font-size="21" fill="#6B655A" >Dec 19</text>
+<text x="1100" y="393" font-family='Helvetica,Arial,sans-serif' font-size="21" fill="#6B655A" >Nudge ready</text>
+<line x1="110" y1="427" x2="1290" y2="427" stroke="#D8CFBE"/>
+<text x="110" y="471" font-family='Helvetica,Arial,sans-serif' font-size="21" fill="#1E1E1E" font-weight="bold">Example Tattoo Studio</text>
+<text x="560" y="471" font-family='Helvetica,Arial,sans-serif' font-size="21" fill="#6B655A" >Replied</text>
+<text x="900" y="471" font-family='Helvetica,Arial,sans-serif' font-size="21" fill="#6B655A" >Dec 20</text>
+<text x="1100" y="471" font-family='Helvetica,Arial,sans-serif' font-size="21" fill="#6B655A" >Draft answer</text>
+<line x1="110" y1="505" x2="1290" y2="505" stroke="#D8CFBE"/>
+<text x="110" y="549" font-family='Helvetica,Arial,sans-serif' font-size="21" fill="#1E1E1E" font-weight="bold">Example Bakery</text>
+<text x="560" y="549" font-family='Helvetica,Arial,sans-serif' font-size="21" fill="#6B655A" >No reply after nudge</text>
+<text x="900" y="549" font-family='Helvetica,Arial,sans-serif' font-size="21" fill="#6B655A" >Dec 21</text>
+<text x="1100" y="549" font-family='Helvetica,Arial,sans-serif' font-size="21" fill="#6B655A" >Closed</text>
+<text x="70" y="655" font-family='Helvetica,Arial,sans-serif' font-size="16" fill="#6B655A">Fictional rows. One pitch, one follow-up, then stop.</text></svg>
