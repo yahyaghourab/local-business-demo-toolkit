@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Your real pitch tracker contains business handles and links — keep it private.
+# Copy templates/tracker.csv to tracker.local.csv and fill that in instead.
+tracker.local.csv
+tracker.local.md
+*.local.*
+
+# Demo build output
+dist/
+node_modules/
+.env
